@@ -1,0 +1,31 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "foxapis-haystack"
+version = "0.1.0"
+description = "Haystack Toolset for FoxAPIs: sourced company, person, funding, layoff and executive-change records."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+keywords = ["haystack", "foxapis", "tools", "agents", "company-data", "due-diligence"]
+classifiers = [
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+]
+dependencies = ["haystack-ai>=2.19.0", "requests"]
+
+[project.urls]
+Homepage = "https://foxapis.com/docs"
+Repository = "https://github.com/OsakaSaul/foxapis-haystack"
+Issues = "https://github.com/OsakaSaul/foxapis-haystack/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/haystack_integrations"]
+
+[tool.hatch.build.targets.sdist]
+include = ["src/", "tests/", "README.md", "LICENSE"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
