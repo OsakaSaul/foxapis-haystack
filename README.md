@@ -1,6 +1,6 @@
 # foxapis-haystack
 
-A [Haystack](https://haystack.deepset.ai) `Toolset` that gives an Agent seven tools over [FoxAPIs](https://foxapis.com/docs): sourced records about companies and people. Every answer comes back as JSON with its record links.
+A [Haystack](https://haystack.deepset.ai) `Toolset` that gives an Agent seven tools over [FoxAPIs](https://foxapis.com/docs?ref=gh-haystack): sourced records about companies and people. Every answer comes back as JSON with its record links.
 
 | Tool | What it returns |
 | --- | --- |
@@ -12,7 +12,7 @@ A [Haystack](https://haystack.deepset.ai) `Toolset` that gives an Agent seven to
 | `foxapis_executive_changes` | Executive appointments and departures from company filings |
 | `foxapis_federal_contract_awards` | US federal contract awards |
 
-Credits are spent from the account of your key; what each call costs is listed at https://foxapis.com/pricing . A call that finds nothing is not charged. A key with free starting credits: https://foxapis.com/trial
+Credits are spent from the account of your key; what each call costs is listed at https://foxapis.com/pricing?ref=gh-haystack . A call that finds nothing is not charged. A key with free starting credits: https://foxapis.com/trial?ref=gh-haystack
 
 ## Install
 
